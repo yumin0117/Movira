@@ -2,6 +2,8 @@
 
 [웹사이트 열기](https://yumin0117.github.io/Movira/) · [코드 저장소](https://github.com/yumin0117/Movira)
 
+https://github.com/user-attachments/assets/f55168a5-cabb-46ce-b4ad-026579067c14
+
 사진·동영상에서 여러 사람을 찾고, 각 사람의 관절·뼈대·뒤꿈치·발끝을 표시하는 웹 앱입니다. 사람 크기에 맞춰 화면을 나누어 찾고 중복을 줄입니다. 양쪽 어깨와 같은 쪽 골반도 이어 몸통 양옆을 표시합니다.
 
 **몸과 양손·손가락을 함께 인식**합니다. 사람별 손목에 연결된 손 영역을 분석하고, 손마다 21개 표시점을 같은 영상 프레임에 그립니다. 손은 청록색 선으로 표시합니다. 손이 작거나 흐리거나 가려졌을 때는 생략할 수 있습니다. 손용 신경망·GPU 연산·학습 코드를 직접 작성했고 손용 외부 사전학습 가중치는 사용하지 않았습니다. 기존 몸 가중치는 사용자의 선택대로 유지했습니다. [초기 손 학습](HAND-VALIDATION.md) · [손 탐색 개선](HAND-SEARCH-VALIDATION.md) · [손 관절 오차 검증](HAND-JOINT-VALIDATION.md) · [주먹 보완 학습과 한계](HAND-FIST-VALIDATION.md)
