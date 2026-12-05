@@ -2,7 +2,7 @@
 
 [웹사이트 열기](https://yumin0117.github.io/Movira/) · [코드 저장소](https://github.com/yumin0117/Movira)
 
-https://github.com/user-attachments/assets/f55168a5-cabb-46ce-b4ad-026579067c14
+![Movira 시연 영상](https://raw.githubusercontent.com/yumin0117/Pass/c0f73df6cb70b0de12065fa58184d98dc492e70e/movira-demo.gif)
 
 사진·동영상에서 여러 사람을 찾고, 각 사람의 관절·뼈대·뒤꿈치·발끝을 표시하는 웹 앱입니다. 사람 크기에 맞춰 화면을 나누어 찾고 중복을 줄입니다. 양쪽 어깨와 같은 쪽 골반도 이어 몸통 양옆을 표시합니다.
 
