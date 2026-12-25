@@ -3,7 +3,7 @@
 기본 폴더: 바탕화면 `Movira_test_Video`.
 
 - `images/`: 내려받은 사진 원본.
-- `pixels/`: Windows 이미지 기능으로 디코딩한 BGRA 픽셀. 직접 작성한 학습 CLI에서 읽음.
+- `pixels/`: Windows 이미지 기능으로 디코딩한 BGRA 픽셀. 모비라의 학습 CLI에서 읽음.
 - `movira-dataset.json`: 브라우저에서 열 수 있는 사진·정답 묶음.
 - `sources.json`: 각 원본 URL, 메타데이터의 라이선스, 파일 해시, 변환 내용.
 - `person_keypoints_val2017.json`: 원본 정답 자료. 사전학습 모델이나 실행 코드가 아님.
